@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>MAEWALLIS | Desarrollo de Software</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>MAEWALLIS</h1>
+    <p>Soluciones profesionales en software y aplicaciones</p>
+</header>
+
+<nav class="menu">
+    <div class="logo">
+        <a href="index.html">
+            <img src="https://concepto.de/wp-content/uploads/2015/03/software-1-e1550080097569.jpg">
+        </a>
+    </div>
+    <div class="links">
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html">Contacto</a>
+    </div>
+</nav>
+
+<section class="section anim fade">
+    <h2>Bienvenidos</h2>
+    <p>
+        En MAEWALLIS desarrollamos software y aplicaciones que ayudan
+        a las empresas a crecer, optimizar procesos y digitalizar su negocio.
+    </p>
+</section>
+
+<section class="section anim slide">
+    <h2>¿Qué hacemos?</h2>
+    <p>
+        Creamos soluciones tecnológicas a la medida, enfocadas en eficiencia,
+        seguridad y escalabilidad empresarial.
+    </p>
+</section>
+
+<section class="section anim zoom">
+    <h2>Nuestras Soluciones</h2>
+    <p>✔ Aplicaciones web empresariales</p>
+    <p>✔ Apps móviles Android y iOS</p>
+    <p>✔ Software a medida</p>
+    <p>✔ Integraciones en la nube</p>
+    <p>✔ Automatización de procesos</p>
+</section>
+
+<section class="section anim fade">
+    <h2>Tecnologías</h2>
+    <p>
+        Trabajamos con HTML, CSS, JavaScript, React, Node.js y bases de datos
+        modernas para crear soluciones seguras y escalables.
+    </p>
+</section>
+
+<section class="section anim zoom">
+    <h2>¿Listo para iniciar tu proyecto?</h2>
+    <p>
+        Contáctanos y transforma tu idea en una solución tecnológica real.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 MAEWALLIS. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+const animElements = document.querySelectorAll('.anim');
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.style.animationPlayState = 'running';
+            entry.target.style.opacity = '1';
+        }
+    });
+}, { threshold: 0.2 });
+
+animElements.forEach(el => {
+    el.style.animationPlayState = 'paused';
+    observer.observe(el);
+});
+</script>
+
+</body>
+</html>

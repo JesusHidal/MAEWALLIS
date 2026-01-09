@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Servicios | MAEWALLIS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Nuestros Servicios</h1>
+    <p>Soluciones tecnológicas a la medida</p>
+</header>
+
+<nav class="menu">
+    <div class="logo">
+        <a href="index.html">
+            <img src="https://concepto.de/wp-content/uploads/2015/03/software-1-e1550080097569.jpg" alt="MAEWALLIS">
+        </a>
+    </div>
+    <div class="links">
+        <a href="index.html">Inicio</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="contacto.html">Contacto</a>
+    </div>
+</nav>
+
+<!-- SERVICIOS -->
+<section class="section anim slide">
+    <h2>¿Qué ofrecemos?</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="https://cdn-icons-png.flaticon.com/512/906/906324.png">
+            <h3>Desarrollo Web</h3>
+            <p>
+                Aplicaciones web modernas, seguras y escalables para empresas
+                y startups.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="https://cdn-icons-png.flaticon.com/512/888/888879.png">
+            <h3>Apps Móviles</h3>
+            <p>
+                Aplicaciones móviles optimizadas para Android y iOS con alto
+                rendimiento.
+            </p>
+        </div>
+
+        <div class="card">
+            <img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png">
+            <h3>Software a Medida</h3>
+            <p>
+                Sistemas personalizados que se adaptan a los procesos
+                específicos de tu negocio.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- MOCKUPS -->
+<section class="section anim zoom">
+    <h2>Mockups de Aplicaciones</h2>
+    <p>
+        Ejemplos visuales de aplicaciones y sistemas desarrollados
+        para empresas modernas.
+    </p>
+
+    <div class="mockups">
+        <div class="mockup-card">
+            <div class="mockup-image">
+                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9" alt="App móvil">
+            </div>
+            <h3>Aplicación Móvil</h3>
+            <p>Apps intuitivas y optimizadas para Android y iOS.</p>
+        </div>
+
+        <div class="mockup-card">
+            <div class="mockup-image">
+                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" alt="App web">
+            </div>
+            <h3>Aplicación Web</h3>
+            <p>Plataformas web empresariales y dashboards modernos.</p>
+        </div>
+
+        <div class="mockup-card">
+            <div class="mockup-image">
+                <img src="https://images.unsplash.com/photo-1556155092-8707de31f9c4" alt="Software empresarial">
+            </div>
+            <h3>Software Empresarial</h3>
+            <p>Sistemas administrativos y soluciones internas.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 MAEWALLIS. Todos los derechos reservados.</p>
+</footer>
+
+<script>
+const animElements = document.querySelectorAll('.anim');
+
+const observer = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.style.animationPlayState = 'running';
+            entry.target.style.opacity = '1';
+        }
+    });
+}, { threshold: 0.2 });
+
+animElements.forEach(el => {
+    el.style.animationPlayState = 'paused';
+    observer.observe(el);
+});
+</script>
+
+</body>
+</html>

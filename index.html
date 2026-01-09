@@ -2,21 +2,16 @@
 <html lang="es">
 <head>
     <meta charset="UTF-8">
-    <title>MAEWALLIS | Desarrollo de Software</title>
+    <title>MAEWALLIS | Software Empresarial</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<header>
-    <h1>MAEWALLIS</h1>
-    <p>Soluciones profesionales en software y aplicaciones</p>
-</header>
-
 <nav class="menu">
     <div class="logo">
         <a href="index.html">
-            <img src="https://concepto.de/wp-content/uploads/2015/03/software-1-e1550080097569.jpg">
+            <img src="https://concepto.de/wp-content/uploads/2015/03/software-1-e1550080097569.jpg" alt="MAEWALLIS">
         </a>
     </div>
     <div class="links">
@@ -26,67 +21,46 @@
     </div>
 </nav>
 
-<section class="section anim fade">
-    <h2>Bienvenidos</h2>
+<header class="hero hero-img">
+    <div class="hero-content">
+        <h1>MAEWALLIS</h1>
+        <p>Desarrollo de Software y Aplicaciones Empresariales</p>
+    </div>
+</header>
+
+<section class="about">
+    <h2>Sobre Nosotros</h2>
     <p>
-        En MAEWALLIS desarrollamos software y aplicaciones que ayudan
-        a las empresas a crecer, optimizar procesos y digitalizar su negocio.
+        MAEWALLIS es una empresa especializada en el desarrollo de software
+        empresarial y aplicaciones a medida. Creamos soluciones digitales
+        que optimizan procesos, reducen costos y mejoran la productividad.
     </p>
 </section>
 
-<section class="section anim slide">
-    <h2>¿Qué hacemos?</h2>
-    <p>
-        Creamos soluciones tecnológicas a la medida, enfocadas en eficiencia,
-        seguridad y escalabilidad empresarial.
-    </p>
-</section>
+<section class="goals">
+    <h2>Nuestras Metas</h2>
 
-<section class="section anim zoom">
-    <h2>Nuestras Soluciones</h2>
-    <p>✔ Aplicaciones web empresariales</p>
-    <p>✔ Apps móviles Android y iOS</p>
-    <p>✔ Software a medida</p>
-    <p>✔ Integraciones en la nube</p>
-    <p>✔ Automatización de procesos</p>
-</section>
+    <div class="goal-cards">
+        <div class="goal-card">
+            <h3>Innovación</h3>
+            <p>Desarrollar software moderno, seguro y escalable.</p>
+        </div>
 
-<section class="section anim fade">
-    <h2>Tecnologías</h2>
-    <p>
-        Trabajamos con HTML, CSS, JavaScript, React, Node.js y bases de datos
-        modernas para crear soluciones seguras y escalables.
-    </p>
-</section>
+        <div class="goal-card">
+            <h3>Calidad</h3>
+            <p>Entregar soluciones confiables y profesionales.</p>
+        </div>
 
-<section class="section anim zoom">
-    <h2>¿Listo para iniciar tu proyecto?</h2>
-    <p>
-        Contáctanos y transforma tu idea en una solución tecnológica real.
-    </p>
+        <div class="goal-card">
+            <h3>Crecimiento</h3>
+            <p>Convertirnos en aliados tecnológicos de nuestros clientes.</p>
+        </div>
+    </div>
 </section>
 
 <footer>
     <p>© 2026 MAEWALLIS. Todos los derechos reservados.</p>
 </footer>
-
-<script>
-const animElements = document.querySelectorAll('.anim');
-
-const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.style.animationPlayState = 'running';
-            entry.target.style.opacity = '1';
-        }
-    });
-}, { threshold: 0.2 });
-
-animElements.forEach(el => {
-    el.style.animationPlayState = 'paused';
-    observer.observe(el);
-});
-</script>
 
 </body>
 </html>

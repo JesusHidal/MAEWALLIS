@@ -8,11 +8,6 @@
 </head>
 <body>
 
-<header>
-    <h1>Nuestros Servicios</h1>
-    <p>Soluciones tecnológicas a la medida</p>
-</header>
-
 <nav class="menu">
     <div class="logo">
         <a href="index.html">
@@ -26,96 +21,38 @@
     </div>
 </nav>
 
-<!-- SERVICIOS -->
-<section class="section anim slide">
-    <h2>¿Qué ofrecemos?</h2>
+<section class="software">
+    <h2>Software Disponible</h2>
 
-    <div class="cards">
-        <div class="card">
-            <img src="https://cdn-icons-png.flaticon.com/512/906/906324.png">
-            <h3>Desarrollo Web</h3>
+    <div class="software-cards">
+
+        <!-- SISTEMA MAQUILADORA -->
+        <div class="software-card">
+            <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d" alt="Persona trabajando en empresa">
+            <h3>Sistema para Maquiladoras</h3>
             <p>
-                Aplicaciones web modernas, seguras y escalables para empresas
-                y startups.
+                Software empresarial para el control de producción,
+                procesos internos, inventarios y reportes administrativos
+                dentro de empresas y plantas de trabajo.
             </p>
         </div>
 
-        <div class="card">
-            <img src="https://cdn-icons-png.flaticon.com/512/888/888879.png">
-            <h3>Apps Móviles</h3>
+        <!-- SISTEMA TRANSPORTE -->
+        <div class="software-card">
+            <img src="https://images.unsplash.com/photo-1509749837427-ac94a2553d0e" alt="Autobús Transporte Público">
+            <h3>Sistema de Transporte Público</h3>
             <p>
-                Aplicaciones móviles optimizadas para Android y iOS con alto
-                rendimiento.
+                Plataforma para la gestión de rutas, unidades, horarios,
+                choferes y control administrativo del transporte público.
             </p>
         </div>
 
-        <div class="card">
-            <img src="https://cdn-icons-png.flaticon.com/512/4712/4712109.png">
-            <h3>Software a Medida</h3>
-            <p>
-                Sistemas personalizados que se adaptan a los procesos
-                específicos de tu negocio.
-            </p>
-        </div>
-    </div>
-</section>
-
-<!-- MOCKUPS -->
-<section class="section anim zoom">
-    <h2>Mockups de Aplicaciones</h2>
-    <p>
-        Ejemplos visuales de aplicaciones y sistemas desarrollados
-        para empresas modernas.
-    </p>
-
-    <div class="mockups">
-        <div class="mockup-card">
-            <div class="mockup-image">
-                <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9" alt="App móvil">
-            </div>
-            <h3>Aplicación Móvil</h3>
-            <p>Apps intuitivas y optimizadas para Android y iOS.</p>
-        </div>
-
-        <div class="mockup-card">
-            <div class="mockup-image">
-                <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71" alt="App web">
-            </div>
-            <h3>Aplicación Web</h3>
-            <p>Plataformas web empresariales y dashboards modernos.</p>
-        </div>
-
-        <div class="mockup-card">
-            <div class="mockup-image">
-                <img src="https://images.unsplash.com/photo-1556155092-8707de31f9c4" alt="Software empresarial">
-            </div>
-            <h3>Software Empresarial</h3>
-            <p>Sistemas administrativos y soluciones internas.</p>
-        </div>
     </div>
 </section>
 
 <footer>
     <p>© 2026 MAEWALLIS. Todos los derechos reservados.</p>
 </footer>
-
-<script>
-const animElements = document.querySelectorAll('.anim');
-
-const observer = new IntersectionObserver(entries => {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.style.animationPlayState = 'running';
-            entry.target.style.opacity = '1';
-        }
-    });
-}, { threshold: 0.2 });
-
-animElements.forEach(el => {
-    el.style.animationPlayState = 'paused';
-    observer.observe(el);
-});
-</script>
 
 </body>
 </html>
